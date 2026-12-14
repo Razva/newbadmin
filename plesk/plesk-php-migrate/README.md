@@ -29,6 +29,12 @@ The script does not install PHP versions, modify service plans, or write directl
 
 ## Usage
 
+### Download
+
+```bash
+curl -fSL https://raw.githubusercontent.com/Razva/newbadmin/refs/heads/master/plesk/plesk-php-migrate/plesk-php-migrate.sh -o plesk-php-migrate.sh && chmod +x plesk-php-migrate.sh
+```
+
 ### Interactive mode
 
 ```bash
